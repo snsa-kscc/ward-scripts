@@ -15,7 +15,7 @@ Easy-to-use AVIF image converter for macOS. No Homebrew or MacPorts required!
 Open Terminal and run:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/REPO_NAME/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/snsa-kscc/ward-scripts/main/install.sh | bash
 ```
 
 You'll be prompted for your password once to install the tools.
@@ -41,11 +41,13 @@ After installation, you'll have:
 ### Option 2: Command Line
 
 Convert a single image:
+
 ```bash
 avifenc input.png output.avif
 ```
 
 Convert with quality settings:
+
 ```bash
 avifenc --min 25 --max 35 input.jpg output.avif
 ```
@@ -59,6 +61,7 @@ avifenc --min 25 --max 35 input.jpg output.avif
 ## What is AVIF?
 
 AVIF is a modern image format that provides:
+
 - Better compression than JPEG and PNG
 - Support for transparency (like PNG)
 - Smaller file sizes with same or better quality
